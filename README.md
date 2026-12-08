@@ -98,10 +98,11 @@ Postman and Open Collection request collections.
 
 - [Acko General Insurance Limited APIs API](https://apis.io/collections/acko/open-acko-apis-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Acko Apis Api Phrasing Overlay](https://apis.io/overlays/acko/acko-apis-api-phrasing-overlay/)
 - [Acko Apisetu Overlay](https://apis.io/overlays/acko/acko-apisetu-overlay/)
 
 #### Governance rules (1)
@@ -131,12 +132,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 39.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 50.2 |
+| Contract quality | 54.7 |
 | Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 37.5 |
@@ -171,6 +172,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.8** — Insurance
 
