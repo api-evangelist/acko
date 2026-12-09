@@ -72,9 +72,25 @@ Acko (ACKO Technology & Services Private Limited) is an Indian digital-first gen
 
 Everything profiled for Acko is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/acko/](https://apis.io/providers/acko/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (17)
 
 - [Acko APIs API](https://apis.io/apis/acko/acko-apis-api/) — The APIs API from Acko — 3 operation(s) for apis.
+- [Acko Authentication API](https://apis.io/apis/acko/acko-authentication-api/) — Authentication is managed through OAuth 2.0, ensuring secure access to our APIs. Partners must obtain an access token by providing their client credentials.…
+- [Acko Create Claims API](https://apis.io/apis/acko/acko-create-claims-api/) — The Claim Creation API enables First Notice of Loss (FNOL) submission to initiate the claims process. The endpoint requires policy identifier, incident…
+- [Acko Credit Life API](https://apis.io/apis/acko/acko-credit-life-api/) — The Credit Life Issuance API enables policy generation during loan disbursal by capturing customer, loan, insured, and nominee details. The endpoint…
+- [Acko Credit Life Proposal API](https://apis.io/apis/acko/acko-credit-life-proposal-api/) — The Credit Life Proposal API enables the creation and management of credit life insurance proposals for loans that require underwriting approval. The…
+- [Acko Cyber Protection API](https://apis.io/apis/acko/acko-cyber-protection-api/) — The Cyber Protection Issuance API provides coverage for digital assets and online transactions. It requires user details, device information, and…
+- [Acko Electronics API](https://apis.io/apis/acko/acko-electronics-api/) — The Electronic Device Issuance API allows partners to issue policies for electronic devices such as smartphones, laptops, and tablets. It requires device…
+- [Acko Financial API](https://apis.io/apis/acko/acko-financial-api/) — The Financial Endorsement API handles all policy modifications that affect premium calculations. Use these endpoints when implementing sum-insured…
+- [Acko Fire API](https://apis.io/apis/acko/acko-fire-api/) — The Fire Issuance API enables the creation and issuance of fire insurance policies by accepting detailed order information, insured property details,…
+- [Acko Get Claims API](https://apis.io/apis/acko/acko-get-claims-api/) — The Claim Retrieval API provides comprehensive access to claim information by claim or policy identifier. Response data includes detailed status history,…
+- [Acko GIG API](https://apis.io/apis/acko/acko-gig-api/) — The Gig Worker Insurance APIs enable on-demand coverage for task-based or shift-based workforce. These endpoints accept job identifiers, task duration…
+- [Acko Health API](https://apis.io/apis/acko/acko-health-api/) — Our Health Insurance APIs facilitate Group Mediclaim (GMC) implementation with streamlined onboarding processes. Features include census data upload,…
+- [Acko House API](https://apis.io/apis/acko/acko-house-api/) — The Home Insurance APIs provide protection for both structure and contents. Integration requires property details including geo-coordinates, built-up area,…
+- [Acko Loan Shield API](https://apis.io/apis/acko/acko-loan-shield-api/) — The Credit Insurance APIs offer protection solutions specifically designed for lending products. These endpoints support loan-life coverage, EMI protection,…
+- [Acko Non Financial API](https://apis.io/apis/acko/acko-non-financial-api/) — Our Non-Financial Endorsement API processes data-only changes such as contact information or address updates that don't impact premium amounts. These…
+- [Acko Policy Retrieval API](https://apis.io/apis/acko/acko-policy-retrieval-api/) — The Policy Retrieval API provides access to policy details by policy id and policy number. It returns comprehensive policy information including coverage…
+- [Acko Trip API](https://apis.io/apis/acko/acko-trip-api/) — The Trip Insurance APIs are designed for on-demand travel coverage. These endpoints allow partners to issue policies for single trips, multi-city…
 
 ### Published properties
 
@@ -91,6 +107,18 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Acko Agentic Access](https://apis.io/agentic-access/acko/acko-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [ConsentArtifactSchema](https://apis.io/schemas/acko/acko-consent-artifact-schema/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Acko Context](https://apis.io/jsonld/acko/acko-context/)
 
 #### Collections (1)
 
@@ -122,11 +150,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](http://www.acko.com)
+- [Website](https://www.acko.com)
 - [Documentation](https://www.acko.com/enterprise/documentation/enterprise.html)
 - [API reference](https://www.acko.com/enterprise/documentation/enterprise.html)
 - [Support](https://www.acko.com/contact-us/)
 - [Blog](https://www.acko.com/articles/)
+- [Trust centre](https://www.acko.com/life-insurance/glossary/trust/)
 - [Terms of service](https://www.acko.com/terms-and-conditions/)
 - [Privacy policy](https://www.acko.com/privacy-policy/)
 
