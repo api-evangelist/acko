@@ -108,11 +108,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Acko Agentic Access](https://apis.io/agentic-access/acko/acko-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (32)
 
 The data models the API reads and writes.
 
+- [CentralAuthResponse](https://apis.io/schemas/acko/acko-central-auth-response/)
 - [ConsentArtifactSchema](https://apis.io/schemas/acko/acko-consent-artifact-schema/)
+- [CreateClaimRequest](https://apis.io/schemas/acko/acko-create-claim-request/)
+- [CreditLifePolicyRequestDTO](https://apis.io/schemas/acko/acko-credit-life-policy-request-dto/)
+- [CreditLifePolicyResponseDTO](https://apis.io/schemas/acko/acko-credit-life-policy-response-dto/)
+- [EndorsementDependentUpdationDTO](https://apis.io/schemas/acko/acko-endorsement-dependent-updation-dto/)
+- [EndorsementGIGSessionCreationDTO](https://apis.io/schemas/acko/acko-endorsement-gigsession-creation-dto/)
+- [EndorsementNomineeUpdationDTO](https://apis.io/schemas/acko/acko-endorsement-nominee-updation-dto/)
+- [EndorsementResponse](https://apis.io/schemas/acko/acko-endorsement-response/)
+- [ExternalCreateClaimResponse](https://apis.io/schemas/acko/acko-external-create-claim-response/)
+- [HealthPolicyRequestDTO](https://apis.io/schemas/acko/acko-health-policy-request-dto/)
+- [HousePolicyRequestDTO](https://apis.io/schemas/acko/acko-house-policy-request-dto/)
+- [IssuanceResponse](https://apis.io/schemas/acko/acko-issuance-response/)
+- [JarvisClaimsResponse](https://apis.io/schemas/acko/acko-jarvis-claims-response/)
+- [LifeEndorsementRequestDTO](https://apis.io/schemas/acko/acko-life-endorsement-request-dto/)
+- [LifePolicyRequestDTO](https://apis.io/schemas/acko/acko-life-policy-request-dto/)
+- [LoanPolicyRequestDTO](https://apis.io/schemas/acko/acko-loan-policy-request-dto/)
+- [LoanPolicyResponseDTO](https://apis.io/schemas/acko/acko-loan-policy-response-dto/)
+- [PartnershipCancellationRequestDTO](https://apis.io/schemas/acko/acko-partnership-cancellation-request-dto/)
+- [PartnershipCreditLifePolicyRequest](https://apis.io/schemas/acko/acko-partnership-credit-life-policy-request/)
+- [PartnershipEndorsementRequestDTO](https://apis.io/schemas/acko/acko-partnership-endorsement-request-dto/)
+- [PartnershipLoanPolicyRequest](https://apis.io/schemas/acko/acko-partnership-loan-policy-request/)
+- [PartnershipOneCyberProtectionPolicyIssuanceRequestDTO](https://apis.io/schemas/acko/acko-partnership-one-cyber-protection-policy-issuance-request-dto/)
+- [PartnershipOneElectronicsRequestDTOPolicyMetaDataInsured](https://apis.io/schemas/acko/acko-partnership-one-electronics-request-dtopolicy-meta-data-insured/)
+- [PartnershipOneFireIssuancePolicyRequestDTO](https://apis.io/schemas/acko/acko-partnership-one-fire-issuance-policy-request-dto/)
+- …and 7 more published on APIs.io
 
 #### JSON-LD (1)
 
